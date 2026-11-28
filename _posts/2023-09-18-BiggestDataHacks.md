@@ -16,4 +16,12 @@ UPDATED: Jan 2024
 
 ![](../_asset/2023-09-18_BiggestDataHacks_image_1.jpg)
 
+
+## Update 2026 
+
+![](../_asset/2023-09-18-BiggestDataHacks-1795870728174.webp)
+
+## Links
+
+
 <https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/>
