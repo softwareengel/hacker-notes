@@ -1,5 +1,5 @@
 ---
-title: GitHub Copilot asked me to rephrase to save chat . So I did.
+title: GitHub Copilot asked me to rephrase to save chat. So I did.
 tags:
   - github
   - copilot
