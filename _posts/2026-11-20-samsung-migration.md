@@ -16,5 +16,5 @@
 ## ToDo 
 - Dual Sim - 2. Sim rein ? 
 - ms auth Creds
-- switch 
+- [ ] switch 
 - 
