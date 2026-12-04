@@ -4,23 +4,28 @@
 - 
 
 # Audio TTS Live Transcription APP 
-- google Gemini Live TTS 
+- Google Gemini Live TTS 
 
 ## OSS Mindmapping FE im Browser ohne Backend 
 - wie Xmind , Meindmeister 
-
 
 # Revierplanung Web APP
 - WASM + Duckdb, pwa, AdHocData Cleaning 
 	- Web Analytics 
 
-
 # Palantir Alternative 
 
-- REvierplanung
-- Lanschaftsplanung 
-- Bestandsaalyse Wohnungswirtschaft 
+- Revierplanung
+- Landschaftsplanung 
+- Wassergebiete
+- Bestandsanalyse Wohnungswirtschaft 
 - Trassen -Analyse Energie 
-- AdHocDAten Vis
-- 
+- AdHocDaten Vis
 
+## Eigenes ERP 
+- Re+Repos+KU mwst 
+- Redmine Migration 
+- Eigenes Odoo 
+- migriere gitlab zu ... ? 
+
+- 
