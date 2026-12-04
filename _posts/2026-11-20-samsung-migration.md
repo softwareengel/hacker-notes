@@ -15,7 +15,7 @@
 
 ## ToDo 
 - [ ] Dual Sim - 2. Sim rein ? 
-- [ ] ms auth Creds
+- [x] ms auth Creds
 - [x] switch 
 - [x] termux + git sync
 - [x] obsidian 

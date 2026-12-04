@@ -11,8 +11,16 @@
 
 
 # Revierplanung Web APP
-- 
+- WASM + Duckdb, pwa, AdHocData Cleaning 
+	- Web Analytics 
 
 
 # Palantir Alternative 
+
+- REvierplanung
+- Lanschaftsplanung 
+- Bestandsaalyse Wohnungswirtschaft 
+- Trassen -Analyse Energie 
+- AdHocDAten Vis
+- 
 
