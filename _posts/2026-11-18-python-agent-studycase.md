@@ -9,8 +9,6 @@ toc: true
 toc_sticky: true
 ---
 
-
-
 # Python Coding Study Case 
 
 
