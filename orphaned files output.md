@@ -745,7 +745,7 @@
 - [[_posts/2024-06-06-fourier.md]]
 - [[_posts/2024-05-04-momo.md]]
 - [[_posts/2024-01-12-ArchiveBox.md]]
-- [[_posts/2023-09-18-20-39-00.md]]
+- [[_posts/2023-09-18-Libera.​Chat]]
 - [[_posts/2025-10-24-llm-classroom.md]]
 - [[_posts/2024-06-07-csv.md]]
 - [[_posts/2025-02-12face.md]]

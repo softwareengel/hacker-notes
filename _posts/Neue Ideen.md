@@ -1,6 +1,7 @@
 - KMU ERP 
 - Nicht Evolution sondern Revolution
 - Strukturieren Organisieren
+- 
 
 # Audio TTS Live Transcription APP 
 - google Gemini Live TTS 
@@ -10,5 +11,8 @@
 
 
 # Revierplanung Web APP
+- 
 
+
+# Palantir Alternative 
 
