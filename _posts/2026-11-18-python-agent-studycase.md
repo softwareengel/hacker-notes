@@ -31,4 +31,4 @@ https://github.com/TextArena/TextArena#offline-play
 
 https://arxiv.org/pdf/2605.29512
 
-https://github.com/TextArena/TextArena/blob/main/textarena/envs/README.md?utm_source=chatgpt.com
+https://github.com/TextArena/TextArena/blob/main/textarena/envs/README.md
