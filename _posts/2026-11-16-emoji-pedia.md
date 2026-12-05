@@ -1,3 +1,13 @@
+---
+title: Emojipedia
+tags:
+  - Emoji
+  - unicode
+date: 2026-12-05
+toc: true
+toc_sticky: true
+---
+
 
 # Emojipedia
 
