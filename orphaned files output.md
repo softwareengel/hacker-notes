@@ -1026,7 +1026,7 @@
 - [[_posts/2024-06-21-coloring.md]]
 - [[_posts/2025-06-07claptwice.md]]
 - [[_posts/2024-03-21_sktime.md]]
-- [[_posts/2025-08-21gemma.md]]
+- [[_posts/2025-08-21-gemma]]
 - [[_posts/2024-09-03museum.md]]
 - [[_posts/2025-09-24programming.md]]
 - [[_posts/2024-11-16-llamaOcr.md]]
