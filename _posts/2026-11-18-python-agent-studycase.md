@@ -1,5 +1,5 @@
 ---
-title: Python Coding Study Case
+title: Python Coding Case Study
 tags:
   - Python
   - Diy
