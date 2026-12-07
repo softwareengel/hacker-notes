@@ -48,10 +48,13 @@ That gives me one Markdown file per conversation under `doc/chatlog/sessions/` a
 I’d expected to need the script someday. What I hadn’t expected was that reading a JSONL file and replaying its edits would involve less guesswork than asking the thing I’d just been talking to for a copy of our conversation.
 
 
-## Update 
+## Update Today ( 2026-12-04 )
 
 ![](../_asset/2026-12-01-github-claude-deny-1796407691088.webp)
 
+### and astra is working fine ;-) - only finding "topic" is not so good 
+
+![](../_asset/2026-12-01-github-claude-deny-1796408014668.webp)
 
 See <https://gist.github.com/softwareengel/61f36843c6f94004467961f700fec8ba> 
 - [**export_chat.py**](https://gist.github.com/softwareengel/61f36843c6f94004467961f700fec8ba#file-export_chat-py)
