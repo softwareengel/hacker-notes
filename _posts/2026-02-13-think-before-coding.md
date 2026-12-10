@@ -317,6 +317,7 @@ Strong success criteria let you loop independently. Weak criteria ("make it work
 
 ![](../_asset/2026-02-13-think-before-coing-1771020774638.webp)
 
+## Links
 
 https://tildeweb.nl/~michiel/65-lines-of-markdown-a-claude-code-sensation.html
 https://github.com/forrestchang/andrej-karpathy-skills
