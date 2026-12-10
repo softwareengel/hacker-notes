@@ -1,6 +1,8 @@
 ---
 title: "Model, Replay, Simulate: A BPMN Trainer for the Seminar Room"
 tags:
+  - bpmn
+  - trainer
 date: 2026-11-13
 toc: true
 toc_sticky: true
