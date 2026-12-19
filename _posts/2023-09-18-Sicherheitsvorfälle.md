@@ -1,9 +1,9 @@
 ---
 created: 2023-09-18T20:05:56+02:00
-modified: 2023-09-18T20:06:31+02:00
+modified: 2026-12-19
 title: Sicherheitsvorfälle
 tags:
-date: 2026-12-19
+date: 2023-09-18
 toc: true
 toc_sticky: true
 ---
