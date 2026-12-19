@@ -800,7 +800,7 @@
 - [[_posts/2025-11-04-agentigai.md]]
 - [[_posts/2025-04-29localai.md]]
 - [[_posts/2023-09-18-SinglePaged-SimpleJekyllTemplate.md]]
-- [[_posts/2023-09-18-20-05-56.md]]
+- [[_posts/2023-09-18-Sicherheitsvorfälle]]
 - [[_posts/2024-06-10-atlas.nomic.ai.md]]
 - [[_posts/2024-06-09-codellm.md]]
 - [[_posts/2025-06-25lmstudiomcp.md]]
