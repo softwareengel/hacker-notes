@@ -146,7 +146,7 @@
 - [[_posts/2025-01-27-DeepSeek.md]]
 - [[_posts/2025-08-19whisper.md]]
 - [[_posts/2024-07-08-liveportrait.md]]
-- [[_posts/2023-09-18-20-04-31-Radware Live Threat Map.md]]
+- [[_posts/2023-09-18-Radware Live Threat Map]]
 - [[_posts/2023-09-18-Chrome DevTools Protocol.md]]
 - [[_posts/2019-04-18-welcome-to-jekyll.md]]
 - [[_posts/2024-03-11-FastUI.md]]
