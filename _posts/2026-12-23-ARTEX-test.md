@@ -204,3 +204,5 @@ Ein sauber dokumentierter Nicht-Test ist wertvoller als ein übertriebener Erfol
 
 ![](../_asset/2026-12-23-ARTEX-test-1798065187378.webp)
 
+![](../_asset/2026-12-23-ARTEX-test-1798065224209.webp)
+
