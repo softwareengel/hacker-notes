@@ -177,3 +177,30 @@ Der wichtigste Erfolg dieses Versuchs war kein spektakulärer Scan, sondern ein 
   
 
 Ein sauber dokumentierter Nicht-Test ist wertvoller als ein übertriebener Erfolgsbericht. Für softwareengel.de bleibt die Sicherheitsbewertung offen, bis ein neuer Lauf vollständig, innerhalb des genehmigten Scopes und mit überprüfbaren Ergebnissen abgeschlossen ist.
+
+## Screens
+![](../_asset/2026-12-23-ARTEX-test-1798065123298.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065131142.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065135696.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065141229.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065150599.webp)
+
+
+![](../_asset/2026-12-23-ARTEX-test-1798065157212.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065162796.webp)
+![](../_asset/2026-12-23-ARTEX-test-1798065168259.webp)
+
+
+![](../_asset/2026-12-23-ARTEX-test-1798065173996.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065177942.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065183736.webp)
+
+![](../_asset/2026-12-23-ARTEX-test-1798065187378.webp)
+
