@@ -6,7 +6,7 @@ tags:
 Date: 2024-03-05
 ---
 
-# 
+
 # SinglePaged - Simple Jekyll template
 
 <https://github.com/t413/SinglePaged>

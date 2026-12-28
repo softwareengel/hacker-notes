@@ -6,7 +6,9 @@ tags:
   - surfce
   - Linux
   - install
-Date: 2024-02-20
+date: 2024-02-20
+toc: true
+toc_sticky: true
 ---
 
 # Linux on Surface - Installation and Setup
@@ -17,3 +19,5 @@ This guide will take you through the process of installing Linux on a fresh Surf
 ![](../_asset/2023-09-18-surfaceLinux_image_1.jpg)
 
 <https://github.com/linux-surface/linux-surface/wiki/Installation-and-Setup>
+
+# 
